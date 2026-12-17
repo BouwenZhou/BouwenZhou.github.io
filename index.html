@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20260923-t">
+<link rel="stylesheet" href="style.css?v=20261217">
 <script>
   (() => {
     const saved = localStorage.getItem('theme');
@@ -83,8 +83,9 @@
         impact in the physical world. I believe UDAs represent an important path toward <strong>AGI</strong>.
       </p>
       <p>
-        I study computer-use agents as a research intern on Alibaba’s <strong>Qwen Base Model Team</strong>,
-        advised by <strong>Que Shen</strong>. In November, our team released <a href="#qwen4-max"><strong>Qwen4-Max</strong></a>.
+        I am a research intern on Alibaba’s <strong>Qwen Base Model Team</strong>, advised by <strong>Que Shen</strong>.
+        As a core contributor to <a href="#qwen4-max"><strong>Qwen4-Max</strong></a>, I worked on post-training
+        for computer-use agents that operate professional software.
         Previously, I interned at <strong>Huawei Multimodal Lab</strong>
         and collaborated remotely with <strong>Microsoft Research Asia</strong>.
       </p>
@@ -114,7 +115,7 @@
       <li class="tl-item k-release" style="--i:0">
         <span class="tl-dot" aria-hidden="true"></span>
         <time datetime="2026-11-16">Nov 16, 2026</time>
-        <div class="tl-text">The Qwen team released <a href="#qwen4-max"><strong>Qwen4-Max</strong></a>, a model that can use professional software for long-running tasks. <span class="new-tag">new</span></div>
+        <div class="tl-text">We released <a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener"><strong>Qwen4-Max</strong></a>. I was a core contributor to <a href="#qwen4-max">post-training for real-world computer use</a>.</div>
       </li>
       <li class="tl-item k-release" style="--i:1">
         <span class="tl-dot" aria-hidden="true"></span>
@@ -124,7 +125,7 @@
       <li class="tl-item k-paper" style="--i:2">
         <span class="tl-dot" aria-hidden="true"></span>
         <time>Aug 2026</time>
-        <div class="tl-text"><em>WeaveBench</em> and <em>ST-Lite</em> accepted by <strong>EMNLP 2026</strong>.</div>
+        <div class="tl-text"><em>WeaveBench</em> and <a href="#stlite"><strong>ST-Lite</strong></a> accepted by <strong>EMNLP 2026</strong>.</div>
       </li>
       <li class="tl-item k-star" style="--i:3">
         <span class="tl-dot" aria-hidden="true"></span>
@@ -154,7 +155,7 @@
       <li class="tl-item k-release" style="--i:8">
         <span class="tl-dot" aria-hidden="true"></span>
         <time>Feb 2026</time>
-        <div class="tl-text">Released <em>ST-Lite</em> for efficient long-horizon GUI agents.</div>
+        <div class="tl-text">Released <a href="#stlite"><strong>ST-Lite</strong></a> for efficient long-horizon GUI agents.</div>
       </li>
       <li class="tl-item k-job" style="--i:9">
         <span class="tl-dot" aria-hidden="true"></span>
@@ -165,21 +166,27 @@
 
     <section aria-labelledby="foundation-models">
       <h2 id="foundation-models"><a href="#foundation-models">foundation models</a></h2>
-      <ol class="cv">
+      <ol class="cv models">
         <li id="qwen4-max">
-          <div class="cv-date"><span><time datetime="2026-11-16">Nov 16, 2026</time></span></div>
-          <div class="cv-body">
-            <h3 class="cv-head"><img src="assets/logos/qwen.png" alt="" width="24" height="24"><a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener">Qwen4-Max</a></h3>
-            <div class="cv-role">Qwen Team · Model release</div>
-            <p>Qwen4-Max combines vision and tool use to carry out tasks in professional software. In the release demos, it builds and lights 3D scenes in Blender and refines a game by playing it and inspecting the results.</p>
+          <img class="model-logo" src="assets/logos/qwen.png" alt="" width="42" height="42">
+          <div>
+            <div class="model-heading">
+              <h3><a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener">Qwen4-Max</a></h3>
+              <span class="model-meta"><time datetime="2026-11-16">Nov 2026</time> · <span class="role core">Core Contributor</span></span>
+            </div>
+            <p>I contributed to <strong>post-training</strong> for computer-use agents working with <strong>professional software</strong>. I also helped build systems for <strong>long-horizon tasks</strong> in real-world applications.</p>
+            <div class="links"><a class="btn" href="https://qwen.ai/blog?id=qwen4-max" aria-label="Qwen4-Max blog" target="_blank" rel="noopener">Blog</a></div>
           </div>
         </li>
         <li id="qwen3-8-max">
-          <div class="cv-date"><span><time datetime="2026-08-03">Aug 3, 2026</time></span></div>
-          <div class="cv-body">
-            <h3 class="cv-head"><img src="assets/logos/qwen.png" alt="" width="24" height="24"><a href="https://qwen.ai/blog?id=qwen3.8" target="_blank" rel="noopener">Qwen3.8-Max</a></h3>
-            <div class="cv-role">Qwen Team · Model release</div>
-            <p>Qwen3.8-Max can work on a coding project over several days. In one demonstration, it built a command-line tool from scratch and used feedback from GitHub issues to improve it.</p>
+          <img class="model-logo" src="assets/logos/qwen.png" alt="" width="42" height="42">
+          <div>
+            <div class="model-heading">
+              <h3><a href="https://qwen.ai/blog?id=qwen3.8" target="_blank" rel="noopener">Qwen3.8-Max</a></h3>
+              <span class="model-meta"><time datetime="2026-08-03">Aug 2026</time> · Qwen Team</span>
+            </div>
+            <p>Qwen3.8-Max combines <strong>coding and GUI interaction</strong>. It can write and run code, then check the result in the running application and correct errors.</p>
+            <div class="links"><a class="btn" href="https://qwen.ai/blog?id=qwen3.8" aria-label="Qwen3.8-Max blog" target="_blank" rel="noopener">Blog</a></div>
           </div>
         </li>
       </ol>
@@ -251,15 +258,16 @@
 
       <li class="pair">
         <ol class="cards">
-        <li class="card">
+        <li class="card" id="stlite">
           <figure class="fig"><div class="motion" data-motion="stlite" role="img" aria-label="Animated figure"></div><figcaption><b>Method.</b> ST-Lite keeps the current step in full and only the salient, still-attended tokens of earlier screenshots, holding the KV cache at a fixed 20% budget. Schematic.</figcaption></figure>
           <div class="entry">
             <abbr class="badge b-emnlp">EMNLP 2026</abbr>
             <div class="title">ST-Lite: Training-Free KV Cache Compression with Spatio-Trajectory Guidance for Long-Horizon GUI Agents</div>
-            <div class="author"><em class="role first">First Author</em></div>
+            <div class="author"><em class="role first">Co-First Author</em></div>
             <div class="periodical"><em>Conference on Empirical Methods in Natural Language Processing (EMNLP)</em>, 2026</div>
             <p class="tldr">A training-free KV cache compression method tailored to GUI interaction traces, matching or exceeding Full Cache accuracy at a 20% budget while delivering up to 2.35× decoding speedup.</p>
             <div class="links">
+              <a class="btn" href="https://aclanthology.org/2026.findings-emnlp.455/" target="_blank" rel="noopener">ACL Anthology</a>
               <a class="btn" href="https://arxiv.org/abs/2603.00188" target="_blank" rel="noopener">arXiv</a>
               <a class="btn" href="https://github.com/BouwenZhou/ST-Lite" target="_blank" rel="noopener">Code</a>
               <a class="btn" href="assets/papers/st-lite.png" target="_blank" rel="noopener">Figure</a>
@@ -314,7 +322,7 @@
         <div class="cv-body">
           <div class="cv-head"><img src="assets/logos/qwen.png" alt=""><strong>Qwen Team, Alibaba Group</strong></div>
           <div class="cv-role">Research Intern · Base Model Team · Advised by Que Shen</div>
-          <p>I work on computer-use agents, including <a href="#recreationworld">RecreationWorld</a>, which turns software applications into environments for training and evaluating agents. Team releases during my internship include <a href="#qwen4-max">Qwen4-Max</a> and <a href="#qwen3-8-max">Qwen3.8-Max</a>.</p>
+          <p>I contributed to <a href="#qwen4-max"><strong>Qwen4-Max</strong></a> post-training for long-horizon computer use and helped build <a href="#recreationworld"><strong>RecreationWorld</strong></a> to train and evaluate agents in recreated applications.</p>
         </div>
       </li>
       <li>
@@ -365,7 +373,7 @@
 </main>
 
 <footer class="footer">
-  <div class="container">© Copyright 2026 Bowen Zhou. Last updated: November 2026.</div>
+  <div class="container">© Copyright 2026 Bowen Zhou. Last updated: December 2026.</div>
 </footer>
 </body>
 </html>
